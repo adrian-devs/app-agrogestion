@@ -15,8 +15,8 @@ class ApiConfig {
   //  Para la versión final (release) las direcciones deben empezar por
   //  https:// ; con http:// la aplicación se negará a conectarse.
   // ======================================================================
-  static const String _defaultAuthUrl = 'http://192.168.100.9:3001';
-  static const String _defaultApiUrl = 'http://192.168.100.9:3002';
+  static const String _defaultAuthUrl = 'http://000.000.000.0:3001';
+  static const String _defaultApiUrl = 'http://000.000.000.0:3002';
   // ======================================================================
 
   // Opcional al compilar: --dart-define=API_URL=... --dart-define=AUTH_URL=...
